@@ -1,0 +1,10 @@
+txn_id,timestamp,from,to,amount,reported_fraud
+P1,2026-12-27T18:00,EXTERNAL,Corner Pharmacy,42000,no
+P2,2026-12-28T09:30,EXTERNAL,Holder B,9000,no
+P3,2026-12-28T10:00,Ms Rao,Holder A,150000,yes
+P4,2026-12-28T10:08,Holder A,Holder B,90000,no
+P5,2026-12-28T10:15,Holder A,CASH,40000,no
+P6,2026-12-28T11:02,Holder B,Corner Pharmacy,3200,no
+P7,2026-12-28T11:40,Holder B,Holder C,70000,no
+P8,2026-12-28T12:30,Holder C,CASH,25000,no
+P9,2026-12-28T13:10,Corner Pharmacy,Medical Supplier,15000,no
